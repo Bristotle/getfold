@@ -115,6 +115,148 @@ export const AUTHORS = {
 
 export const POSTS: Post[] = [
   {
+    slug: "how-to-follow-up-first-time-visitors-church",
+    title: "How to follow up first-time visitors at church, step by step",
+    category: "Pastoral care",
+    date: "December 2026",
+    published: "2026-12-05",
+    excerpt:
+      "Most visitors decide whether to come back before the next Sunday. Here is a follow-up plan a church in Ghana can run with a visitors' card, a phone and one willing person, including the texts to send.",
+    answer:
+      "Follow up a first-time visitor the same day with a short, warm message, then call them within the week and invite them to something specific before the next Sunday. Take their name, phone number and how they heard about the church at the service itself, give one named person the job of following up, and keep a record of every visitor so nobody is welcomed twice or forgotten. After four to six weeks, a visitor who keeps coming should be invited to join a class or cell and be added to the register.",
+    body: [
+      {
+        type: "p",
+        text: "Every church in Ghana welcomes its visitors. The ushers point them to a seat, the pastor asks them to stand, the congregation sings Akwaaba. Then the service ends, everybody goes home, and in many churches nobody speaks to that visitor again until they happen to walk in a second time.",
+      },
+      {
+        type: "p",
+        text: "The welcome on Sunday is the easy part. Whether a visitor becomes a member is mostly decided in the six days after it, by whether anybody got in touch. This is a plan for those six days, simple enough for a church with one secretary and a phone.",
+      },
+      { type: "h2", text: "Before the service ends: take their details" },
+      {
+        type: "p",
+        text: "You cannot follow up somebody whose number you do not have. Before the benediction, make sure every visitor has filled in a short card or been spoken to at the visitors' desk. Ask for four things and no more:",
+      },
+      {
+        type: "list",
+        items: [
+          "Their name, as they would like to be called",
+          "A phone number, and whether it is on WhatsApp",
+          "How they heard about the church: a friend, a crusade, a funeral, a poster, online",
+          "Whether they would like a visit or prayer about anything",
+        ],
+      },
+      {
+        type: "p",
+        text: "Resist a long form. Every extra line is one more reason for a visitor to leave it blank, and the date of birth and house number can wait until they decide to join.",
+      },
+      { type: "h2", text: "The first week, day by day" },
+      {
+        type: "table",
+        caption: "A follow-up plan for one visitor",
+        head: ["When", "What", "Who"],
+        rows: [
+          ["Sunday, before evening", "A short text or WhatsApp thanking them for coming", "The pastor, or the follow-up leader in the pastor's name"],
+          ["Monday to Wednesday", "A phone call of two or three minutes, or a voice note if they do not pick up", "One named person on the follow-up team"],
+          ["Midweek", "An invitation to one specific thing: Bible study, a prayer meeting, a youth meeting", "The same person"],
+          ["Saturday", "A reminder of the time of Sunday service", "The same person"],
+          ["The second Sunday", "Somebody who called them greets them by name at the door", "The same person, or an usher who has been told"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The same person all the way through matters more than any message. A visitor who hears from four different people feels processed; a visitor who hears from one person feels known.",
+      },
+      { type: "h2", text: "What to say" },
+      {
+        type: "p",
+        text: "Keep each message short, use their first name, and ask for nothing. Each of these fits in a single text message, so it costs one SMS.",
+      },
+      {
+        type: "quote",
+        text: "Akwaaba, Ama! Thank you for worshipping with us at Bethel Methodist today. We were glad to have you. If you need prayer or anything, reply here. Rev Mensah",
+      },
+      {
+        type: "quote",
+        text: "Hello Kofi, this is Esi from Bethel Methodist. Bible study is on Wednesday at 6:30pm at the chapel, and you are very welcome to join us.",
+      },
+      {
+        type: "quote",
+        text: "Good evening Ama. Service is at 8am tomorrow and we would love to see you again. If you want someone to meet you at the gate, just reply.",
+      },
+      {
+        type: "p",
+        text: "On the phone call, ask how they found the service and whether there is anything the church can pray about. Then listen. If they mention a need, a sick parent, a job search, a child starting school, write it down and make sure the pastor hears about it. That one detail, remembered the next Sunday, does more than any programme.",
+      },
+      { type: "h2", text: "WhatsApp or SMS?" },
+      {
+        type: "p",
+        text: "Use whichever the visitor uses. WhatsApp allows a voice note, which feels personal in a way a typed message does not, and costs the church nothing beyond data. An SMS reaches every phone, including the many members who do not have data on a Sunday evening. Ask on the card whether the number is on WhatsApp, and send by text when it is not.",
+      },
+      {
+        type: "p",
+        text: "Do not add a visitor to the church's WhatsApp group without asking. Being dropped into a group of four hundred people after one visit is the quickest way to make somebody mute the church.",
+      },
+      { type: "h2", text: "Who should do it" },
+      {
+        type: "p",
+        text: "In a small church the pastor can call every visitor personally, and should. A call from the pastor is the most welcome kind there is. Once there are more visitors than the pastor can call in a week, give the job to a small follow-up team, with each visitor assigned to one named member who lives nearby or is of a similar age.",
+      },
+      {
+        type: "p",
+        text: "Whoever does it, one person must own the list. A follow-up plan that belongs to everybody belongs to nobody, and the visitors from a busy harvest Sunday are exactly the ones who get missed.",
+      },
+      { type: "h2", text: "Keep a record of every visitor" },
+      {
+        type: "p",
+        text: "A visitors' book on the table at the back is a start, but it cannot tell you who was called, who came back, or how many of last year's visitors are members now. Keep the visitor list where the follow-up team can see it, with the date of the visit and how they heard. That last column, kept for a year, tells you whether the crusade, the funeral, the radio programme or the members' own invitations actually bring people in.",
+      },
+      {
+        type: "p",
+        text: "In Fold, [visitors are a separate list from members](/help/members/transfers-and-visitors), under Visitors: name, phone, gender, date of visit and how they heard. When a visitor decides to join, Convert adds them to the register without retyping anything, and the statistical return counts both the visitors received in a period and how many of them have become members. Fold does not send visitors a message by itself. The texts above are sent by a person, which is the point of them.",
+      },
+      { type: "h2", text: "After four to six weeks" },
+      {
+        type: "p",
+        text: "A visitor who has come back three or four times is no longer a visitor. Invite them to a class, a cell or a membership class, add them to the register, and hand them from the follow-up team to their class leader. Their pastoral care is now the class leader's job, and from here on a missed Sunday is noticed the way it is for any other member.",
+      },
+      {
+        type: "p",
+        text: "A visitor who did not come back after the first week is not a failure. Send one more message a month later, an invitation to something specific such as a harvest or a carol service, and then let them be. Some will come back at Christmas, and when they do, somebody will remember their name.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "How do you follow up with first-time visitors at church?",
+            a: "Send a short thank-you message the same day, call within the week, and invite them to one specific thing before the next Sunday. Take their name, phone number and how they heard about the church at the service, and give one named person the job of following each visitor up so nobody falls between people.",
+          },
+          {
+            q: "How soon should a church follow up with visitors?",
+            a: "The same day for the first message, and within two or three days for a phone call. Most church guides put the window at 24 to 48 hours, because a visitor is deciding whether to come back long before the next Sunday.",
+          },
+          {
+            q: "What do you text a first-time church visitor?",
+            a: "Thank them by their first name, say you were glad they came, and offer prayer or help without asking for anything. Keep it under 160 characters so it is one text message, and sign it with a real person's name, ideally the pastor's.",
+          },
+          {
+            q: "Who should follow up with first-time guests?",
+            a: "The pastor, where there are few enough visitors to call them all. Otherwise a small follow-up team, with each visitor assigned to one named member who stays with them from the first message to the second Sunday.",
+          },
+        ],
+      },
+      {
+        type: "sources",
+        items: [
+          { label: "Baptist Press: 7 steps to structure your guest follow up process", url: "https://www.baptistpress.com/resource-library/bptoolbox/7-steps-to-structure-your-guest-follow-up-process/" },
+          { label: "ResourceUMC: Encourage guests to return with great follow-ups", url: "https://www.resourceumc.org/content/encourage-guests-to-return-with-great-follow-ups" },
+          { label: "ChurchLeaders: 6 effective ways to follow up with first-time guests", url: "https://churchleaders.com/outreach-missions/outreach-missions-articles/165536-tim-peters-follow-up-with-first-time-guests.html" },
+        ],
+      },
+    ],
+  },
+  {
     slug: "how-to-prepare-your-statistical-return",
     title: "How to prepare a church statistical return, step by step",
     category: "Running the church",

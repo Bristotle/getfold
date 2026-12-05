@@ -59,7 +59,7 @@ export const GUIDE: GuideTopic[] = [
     question: "How do you take attendance, and notice who has stopped coming?",
     answer:
       "A head count of men and women per service is enough for the statistical return. Marking who attended by name is what lets you notice a regular member who has quietly stopped coming, by comparing each person with their own usual pattern rather than with the congregation. That needs several weeks of named attendance before it says anything useful.",
-    posts: ["noticing-when-a-member-stops-coming"],
+    posts: ["noticing-when-a-member-stops-coming", "how-to-follow-up-first-time-visitors-church"],
     help: ["attendance"],
     tools: ["attendance-sheet"],
     terms: ["attendance", "usher", "elder", "presiding-elder", "deacon"],
