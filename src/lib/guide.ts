@@ -70,7 +70,7 @@ export const GUIDE: GuideTopic[] = [
     question: "How should a church record giving, including mobile money?",
     answer:
       "Count cash with two people present and record it the same day, by fund. For mobile money, give the congregation one merchant number or payment link in the church's name rather than a personal number, so every gift arrives with a reference and lands in the church's own account. Agree the month's total with the treasurer before it goes into any report.",
-    posts: ["how-to-set-up-mobile-money-giving-for-your-church", "what-mobile-money-costs-a-church"],
+    posts: ["how-to-count-church-offering", "how-to-set-up-mobile-money-giving-for-your-church", "what-mobile-money-costs-a-church"],
     help: ["giving"],
     features: ["digital-giving", "financial-management"],
     tools: ["offering-count-sheet", "giving-fee-calculator"],

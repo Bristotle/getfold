@@ -400,9 +400,9 @@ export const CATEGORIES: Category[] = [
           {
             type: "steps",
             items: [
-              "Open Giving and choose Record contribution.",
-              "Choose the type: tithe, offering, or one of your own funds.",
-              "Enter the amount in cedis and the date.",
+              "Open Giving, then Contributions, and find Record a contribution.",
+              "Choose the type, tithe or offering, and the fund if it was given for one.",
+              "Enter the amount in cedis. The contribution is dated when you save it, so record Sunday's giving on Sunday.",
               "Attach it to a member if it is a tithe, or leave it anonymous for a general offering.",
               "Save.",
             ],

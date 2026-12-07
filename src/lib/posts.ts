@@ -115,6 +115,145 @@ export const AUTHORS = {
 
 export const POSTS: Post[] = [
   {
+    slug: "how-to-count-church-offering",
+    title: "How to count the church offering: a simple procedure and count sheet",
+    category: "Church finance",
+    date: "December 2026",
+    published: "2026-12-07",
+    excerpt:
+      "Two unrelated counters, a count sheet signed by both, and the money locked away until it is banked. Here is a counting procedure a Ghanaian church can start this Sunday, with a count sheet in cedis.",
+    answer:
+      "Count the church offering with at least two people who are not related, in a closed room, straight after the service, and never let one person handle the money alone from the moment it is collected until it reaches the bank. Each counter counts separately by denomination, the two totals must agree before anybody writes the final figure, and both sign the count sheet. The cash then goes into a locked safe or bag, is banked on the next working day, and the treasurer checks the bank deposit against the signed sheet.",
+    body: [
+      {
+        type: "p",
+        text: "In many churches the offering is counted by whoever is free after service, often the same faithful steward every week, at a table in the vestry with the door open. Nobody doubts that steward. That is exactly the problem: when money goes missing in a system that relies on trust, the person everybody trusted is the one under suspicion, and there is no paper to clear them.",
+      },
+      {
+        type: "p",
+        text: "A counting procedure is not an accusation. It protects the counters as much as the church. Here is one that a church of any size can run with two people, a pen and a printed sheet.",
+      },
+      { type: "h2", text: "Who should count the offering" },
+      {
+        type: "list",
+        items: [
+          "At least two people, every time. Never one person alone, not even for a minute while the other goes to fetch rubber bands.",
+          "People who are not related and do not live in the same house. A husband and wife are one counter, not two.",
+          "A rota, so the same pair does not count every Sunday. Four or six counters taking turns is enough for most churches.",
+          "Appointed by the leaders' meeting or church council and written down, so everybody knows who is allowed in the counting room.",
+          "Not the treasurer. The treasurer checks the count against the bank, and cannot check their own work. Many churches also keep the pastor out of the counting room, for the pastor's own protection.",
+        ],
+      },
+      { type: "h2", text: "The procedure, from the plate to the bank" },
+      {
+        type: "steps",
+        items: [
+          "The ushers bring the offering bowls or bags straight to the counting room together. Two ushers carry it, so it is never in one person's hands.",
+          "The counters close the door. Nobody else comes in until the count is finished and signed.",
+          "Separate the money by type before counting: general offering, tithe envelopes, and anything given for a named fund such as building, welfare or harvest. Keep each pile apart from start to finish.",
+          "Sort the notes and coins by denomination. Turn all the notes the same way up; it makes counting faster and torn or doubtful notes easier to spot.",
+          "The first counter counts each denomination and writes the figures on the count sheet. The second counter then counts the same money again without looking at the first counter's figures.",
+          "Compare. If the two totals agree, write the final figure. If they do not, count that denomination again together until they do. Never split the difference.",
+          "Record each tithe envelope by name and amount on a separate list before the envelopes are thrown away, so every member's tithe can be credited to them.",
+          "Both counters sign and date the sheet. Any correction is crossed through, not overwritten, and initialled by both.",
+          "Put the cash, the signed sheet and the tithe list into a bag, seal it, and lock it in the church safe. Two people take it to the bank on the next working day.",
+          "The treasurer compares the bank deposit slip with the signed count sheet. If they differ by even one cedi, the treasurer asks why before the figure goes into the books.",
+        ],
+      },
+      { type: "h2", text: "A count sheet in cedis" },
+      {
+        type: "p",
+        text: "Print one for every service and every fund. The columns are the same for any church; the numbers below are an example of a general offering from one Sunday service.",
+      },
+      {
+        type: "table",
+        caption: "Offering count sheet: general offering, first service",
+        head: ["Denomination", "Number", "Amount (GHS)"],
+        rows: [
+          ["GHS 200 note", "2", "400.00"],
+          ["GHS 100 note", "3", "300.00"],
+          ["GHS 50 note", "6", "300.00"],
+          ["GHS 20 note", "18", "360.00"],
+          ["GHS 10 note", "25", "250.00"],
+          ["GHS 5 note", "34", "170.00"],
+          ["GHS 2 notes and coins", "41", "82.00"],
+          ["GHS 1 notes and coins", "57", "57.00"],
+          ["50 pesewas", "23", "11.50"],
+          ["20 pesewas", "30", "6.00"],
+          ["10 pesewas", "12", "1.20"],
+          ["Total", "", "1,937.70"],
+        ],
+        note: "Under the total, add: date, service, fund, first counter's total, second counter's total, both counters' names and signatures, and the name of whoever took it to the bank.",
+      },
+      {
+        type: "p",
+        text: "Keep the signed sheets in a file in date order for at least as long as the church keeps its accounts. When the auditors come, or the society asks why December's offering was lower than November's, the sheets are the answer.",
+      },
+      { type: "h2", text: "New notes and old notes on the same plate" },
+      {
+        type: "p",
+        text: "From 1 December 2026 the Bank of Ghana has been issuing a new family of notes, the Heritage Series, in the same denominations from GHS 1 to GHS 200. The old notes remain legal tender with no deadline to exchange them, and coins have not changed. So for the next while the plate will hold both, and both count at face value.",
+      },
+      {
+        type: "p",
+        text: "A new design is also the moment a counterfeit is easiest to pass. The Bank of Ghana's advice is to look at the note against the light, feel for the raised print, and tilt it to see features that move or change colour. A note that fails gets set aside, written on the sheet as doubtful, and taken to the bank, rather than quietly put back into the pile.",
+      },
+      { type: "h2", text: "Mobile money and the count" },
+      {
+        type: "p",
+        text: "More members now give by mobile money, and that money never reaches the plate. It still needs counting. Once a week, somebody other than the person who holds the church's MoMo phone should compare the wallet's statement with what was announced and recorded. A gift that arrives with no name, or a name nobody recognises, should be written down and asked about, not absorbed into the general offering without a record.",
+      },
+      { type: "h2", text: "When the figures do not agree" },
+      {
+        type: "p",
+        text: "A small difference is nearly always a miscount: two notes stuck together, a coin on the floor, a bundle counted twice. Count again. If the count sheet and the bank slip differ, the treasurer asks the two counters and the bank together, and writes down the answer. What a church must never do is let the difference go unexplained because it is small. A procedure that tolerates a missing GHS 10 one week has no answer when GHS 500 goes missing the next.",
+      },
+      { type: "h2", text: "Putting the count in the books" },
+      {
+        type: "p",
+        text: "The signed count sheet is the source. Everything written into the cash book or the church's software should match it, entered by the finance officer rather than by the counters, so the person who counted is not also the person who records.",
+      },
+      {
+        type: "p",
+        text: "In Fold, the finance officer [records the counted offering](/help/giving/record-a-contribution) under Giving, then Contributions: one Offering entry for the general offering, a separate entry for each fund, and each tithe against the member who gave it, so it appears on their giving record. A contribution is dated when it is saved, so record Sunday's count on Sunday, not on Wednesday. The note field is a good place for the service and the counters' names. Every contribution added, changed or deleted appears in the Activity log with the name of the person who did it, and giving can be seen only by the pastor, an administrator and the finance officer. Fold does not count cash; the two counters still do that.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            q: "What is the proper way to count church offering?",
+            a: "At least two unrelated people count it together in a closed room straight after the service. Each counts separately by denomination, the totals must agree, both sign the count sheet, and the money is locked away until it is banked on the next working day.",
+          },
+          {
+            q: "Who should count the offering at church?",
+            a: "A rota of trusted members appointed by the church's leaders, working in pairs who are not related. The treasurer should not count, because the treasurer checks the count against the bank, and many churches also keep the pastor out of the counting room.",
+          },
+          {
+            q: "Why should two people count the offering?",
+            a: "So no single person is ever alone with the church's money, which protects the church against loss and protects the counters against suspicion. Two independent counts also catch the ordinary mistakes, like notes stuck together, that one count misses.",
+          },
+          {
+            q: "What should be on an offering count sheet?",
+            a: "The date, the service, the fund, the number and value of each note and coin, the total, both counters' totals, both counters' signatures, and who took the money to the bank. Keep a separate list of tithe envelopes by name and amount.",
+          },
+          {
+            q: "What should a church do if the offering count does not match the bank deposit?",
+            a: "Count again first, because most differences are miscounts. If the signed sheet and the bank slip still differ, the treasurer asks both counters and the bank and writes down the explanation before the figure goes into the books.",
+          },
+        ],
+      },
+      {
+        type: "sources",
+        items: [
+          { label: "Influence Magazine: What are appropriate procedures for counting an offering?", url: "https://influencemagazine.com/practice/faq--what-are-appropriate-procedures-for-counting-an-offering" },
+          { label: "ResourceUMC: 8 best practices for handling church offering", url: "https://www.resourceumc.org/content/8-best-practices-for-handling-church-offering-pog" },
+          { label: "Church of Scotland: Counting up and recording envelope giving", url: "https://churchofscotland.org.uk/about-us/stewardship-finance-and-trusts/giving-to-the-church/gift-aid/gift-aid-sections/counting-up-and-recording-envelope-giving" },
+          { label: "Bank of Ghana: The Heritage Series banknotes", url: "https://www.bog.gov.gh/?p=57400" },
+        ],
+      },
+    ],
+  },
+  {
     slug: "how-to-follow-up-first-time-visitors-church",
     title: "How to follow up first-time visitors at church, step by step",
     category: "Pastoral care",
